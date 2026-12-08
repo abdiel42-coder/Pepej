@@ -1,0 +1,6 @@
+{
+  "name": "Lumina",
+  "description": "App de fotos con estética liquid glass, desenfoque moderno, galería curada y estudio de creación y edición de imágenes con Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
